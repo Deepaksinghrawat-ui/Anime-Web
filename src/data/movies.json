@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Stranger Things",
+    "description": "When a young boy disappears, his mother, a police chief, and his friends must confront terrifying supernatural forces to get him back.",
+    "genre": "Sci-Fi",
+    "poster": "https://via.placeholder.com/300x450",
+    "backdrop": "https://via.placeholder.com/1920x500",
+    "rating": 8.7
+  },
+  {
+    "id": 2,
+    "title": "The Witcher",
+    "description": "Geralt of Rivia, a solitary monster hunter, struggles to find his place in a world where people often prove more wicked than beasts.",
+    "genre": "Fantasy",
+    "poster": "https://via.placeholder.com/300x450",
+    "backdrop": "https://via.placeholder.com/1920x500",
+    "rating": 8.2
+  },
+  {
+    "id": 3,
+    "title": "Breaking Bad",
+    "description": "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine in order to secure his family's future.",
+    "genre": "Crime",
+    "poster": "https://via.placeholder.com/300x450",
+    "backdrop": "https://via.placeholder.com/1920x500",
+    "rating": 9.5
+  },
+  {
+    "id": 4,
+    "title": "Money Heist",
+    "description": "A criminal mastermind who goes by 'The Professor' has a plan to pull off the biggest heist in recorded history.",
+    "genre": "Thriller",
+    "poster": "https://via.placeholder.com/300x450",
+    "backdrop": "https://via.placeholder.com/1920x500",
+    "rating": 8.3
+  },
+  {
+    "id": 5,
+    "title": "The Crown",
+    "description": "Follows the political rivalries and romance of Queen Elizabeth II's reign and the events that shaped the second half of the 20th century.",
+    "genre": "Drama",
+    "poster": "https://via.placeholder.com/300x450",
+    "backdrop": "https://via.placeholder.com/1920x500",
+    "rating": 8.7
+  }
+]
